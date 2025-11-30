@@ -1,4 +1,6 @@
 # FormValidation
+Coursework for Secure Programming (CS3SP) university module. Created in collaboration with Khaled Qasim. 
+
 Displays the best code security practices when it comes to running a complex form.
 
 # How to Run
