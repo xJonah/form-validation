@@ -1,0 +1,38 @@
+[tool.poetry]
+name = "app"
+version = "0.1.0"
+description = "Form Validation App"
+authors = ["Your Name <you@example.com>"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+fastapi = {extras = ["all"], version = "^0.104.1"}
+uvicorn = {extras = ["standard"], version = "^0.24.0.post1"}
+python-dotenv = "^1.0.0"
+python-multipart = "^0.0.6"
+python-jose = "^3.3.0"
+passlib = {extras = ["bcrypt"], version = "^1.7.4"}
+sqlalchemy = "^2.0.23"
+bcrypt = "^4.1.1"
+httpx = "^0.25.2"
+pytest = "^7.4.3"
+pydantic = {extras = ["email"], version = "^2.5.2"}
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[virtualenvs]
+in-project = true
+path = ".venv"
+
+
+[tool.pytest.ini_options]
+filterwarnings = [
+  
+    # note the use of single quote below to denote "raw" strings in TOML
+    'ignore:Setting per-request cookies=<...>',
+]
